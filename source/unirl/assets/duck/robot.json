@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "name": "duck",
+  "urdf": "urdf/duck.urdf",
+  "joint_order": [
+    "left_hip_yaw_joint",
+    "left_hip_roll_joint",
+    "left_hip_pitch_joint",
+    "left_knee_joint",
+    "left_ankle_joint",
+    "right_hip_yaw_joint",
+    "right_hip_roll_joint",
+    "right_hip_pitch_joint",
+    "right_knee_joint",
+    "right_ankle_joint"
+  ],
+  "body_order": [
+    "base_link",
+    "left_hip_yaw_link",
+    "left_hip_roll_link",
+    "left_thigh_link",
+    "left_calf_link",
+    "left_foot_link",
+    "right_hip_yaw_link",
+    "right_hip_roll_link",
+    "right_thigh_link",
+    "right_calf_link",
+    "right_foot_link"
+  ],
+  "default_joint_positions": {
+    "left_hip_yaw_joint": 0.0,
+    "left_hip_roll_joint": -0.05,
+    "left_hip_pitch_joint": -0.3,
+    "left_knee_joint": 0.8,
+    "left_ankle_joint": -0.5,
+    "right_hip_yaw_joint": 0.0,
+    "right_hip_roll_joint": 0.05,
+    "right_hip_pitch_joint": -0.3,
+    "right_knee_joint": 0.8,
+    "right_ankle_joint": -0.5
+  },
+  "action_scale": 0.25,
+  "control_type": "P",
+  "physics_dt": 0.001,
+  "decimation": 20,
+  "stiffness": {
+    "hip_yaw": 40.0,
+    "hip_roll": 40.0,
+    "hip_pitch": 40.0,
+    "knee": 40.0,
+    "ankle": 35
+  },
+  "damping": {
+    "hip_yaw": 2.0,
+    "hip_roll": 2.5,
+    "hip_pitch": 2.5,
+    "knee": 2.5,
+    "ankle": 0.25
+  },
+  "rated_velocity": {},
+  "effort_limits": {
+    "left_hip_yaw_joint": 17.0,
+    "left_hip_roll_joint": 17.0,
+    "left_hip_pitch_joint": 17.0,
+    "left_knee_joint": 23.7,
+    "left_ankle_joint": 17.0,
+    "right_hip_yaw_joint": 17.0,
+    "right_hip_roll_joint": 17.0,
+    "right_hip_pitch_joint": 17.0,
+    "right_knee_joint": 23.7,
+    "right_ankle_joint": 17.0
+  },
+  "position_limits": {
+    "left_hip_yaw_joint": [
+      -0.348,
+      0.348
+    ],
+    "left_hip_roll_joint": [
+      -0.436,
+      0.279
+    ],
+    "left_hip_pitch_joint": [
+      -1.57,
+      0.0
+    ],
+    "left_knee_joint": [
+      0.0,
+      2.18
+    ],
+    "left_ankle_joint": [
+      -1.15,
+      0.0
+    ],
+    "right_hip_yaw_joint": [
+      -0.348,
+      0.348
+    ],
+    "right_hip_roll_joint": [
+      -0.279,
+      0.436
+    ],
+    "right_hip_pitch_joint": [
+      -1.57,
+      0.0
+    ],
+    "right_knee_joint": [
+      0.0,
+      2.18
+    ],
+    "right_ankle_joint": [
+      -1.15,
+      0.0
+    ]
+  },
+  "velocity_limits": {
+    "left_hip_yaw_joint": 25.0,
+    "left_hip_roll_joint": 25.0,
+    "left_hip_pitch_joint": 25.0,
+    "left_knee_joint": 25.0,
+    "left_ankle_joint": 25.0,
+    "right_hip_yaw_joint": 25.0,
+    "right_hip_roll_joint": 25.0,
+    "right_hip_pitch_joint": 25.0,
+    "right_knee_joint": 25.0,
+    "right_ankle_joint": 25.0
+  }
+}

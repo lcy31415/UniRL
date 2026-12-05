@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="duck">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.058648 0.0007781 -0.046418"
+        rpy="0 0 0" />
+      <mass
+        value="3.8009" />
+      <inertia
+        ixx="0.0059212"
+        ixy="2.6306E-06"
+        ixz="-1.6109E-05"
+        iyy="0.0048198"
+        iyz="-3.9685E-06"
+        izz="0.0064186" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="left_hip_yaw_link">
+    <inertial>
+      <origin
+        xyz="-0.057286 0.00066589 -0.048187"
+        rpy="0 0 0" />
+      <mass
+        value="0.53601" />
+      <inertia
+        ixx="0.00041601"
+        ixy="6.8755E-07"
+        ixz="5.5458E-06"
+        iyy="0.00025158"
+        iyz="-2.5381E-06"
+        izz="0.00023929" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_hip_yaw_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_hip_yaw_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hip_yaw_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.058500000000006 -0.0381000000000094"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="left_hip_yaw_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.348"
+      upper="0.348"
+      effort="17"
+      velocity="25" />
+  </joint>
+  <link
+    name="left_hip_roll_link">
+    <inertial>
+      <origin
+        xyz="0.042057 -0.024394 0.00024996"
+        rpy="0 0 0" />
+      <mass
+        value="0.49501" />
+      <inertia
+        ixx="0.00022529"
+        ixy="1.753E-05"
+        ixz="3.5842E-07"
+        iyy="0.00040603"
+        iyz="-9.3179E-08"
+        izz="0.00024578" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_hip_roll_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_hip_roll_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hip_roll_joint"
+    type="revolute">
+    <origin
+      xyz="-0.0409999999999937 0 -0.0560000000000255"
+      rpy="0 0 0" />
+    <parent
+      link="left_hip_yaw_link" />
+    <child
+      link="left_hip_roll_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.436"
+      upper="0.279"
+      effort="17"
+      velocity="25" />
+  </joint>
+  <link
+    name="left_thigh_link">
+    <inertial>
+      <origin
+        xyz="-0.00012549 0.062334 -0.019357"
+        rpy="0 0 0" />
+      <mass
+        value="1.4869" />
+      <inertia
+        ixx="0.0018403"
+        ixy="-1.0805E-06"
+        ixz="5.2243E-06"
+        iyy="0.0026083"
+        iyz="-6.6613E-06"
+        izz="0.00085446" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_thigh_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_thigh_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hip_pitch_joint"
+    type="revolute">
+    <origin
+      xyz="0.0450000000000036 -0.00599999999998578 0"
+      rpy="0 0 0" />
+    <parent
+      link="left_hip_roll_link" />
+    <child
+      link="left_thigh_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.57"
+      upper="0"
+      effort="17"
+      velocity="25" />
+  </joint>
+  <link
+    name="left_calf_link">
+    <inertial>
+      <origin
+        xyz="0.0002241 0.00027187 -0.067394"
+        rpy="0 0 0" />
+      <mass
+        value="0.35069" />
+      <inertia
+        ixx="0.00052792"
+        ixy="-6.15E-08"
+        ixz="-2.3725E-05"
+        iyy="0.00061938"
+        iyz="-6.9054E-07"
+        izz="0.00010248" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_calf_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_calf_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_knee_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.0650000000000019 -0.153000000000003"
+      rpy="0 0 0" />
+    <parent
+      link="left_thigh_link" />
+    <child
+      link="left_calf_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="2.18"
+      effort="23.7"
+      velocity="25" />
+  </joint>
+  <link
+    name="left_foot_link">
+    <inertial>
+      <origin
+        xyz="0.030086 0.00017709 -0.014076"
+        rpy="0 0 0" />
+      <mass
+        value="0.14539" />
+      <inertia
+        ixx="2.7861E-05"
+        ixy="2.3027E-06"
+        ixz="6.524E-06"
+        iyy="0.0003315"
+        iyz="-1.0861E-06"
+        izz="0.00031155" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_foot_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_foot_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_ankle_joint"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.175500000000078"
+      rpy="0 0 0" />
+    <parent
+      link="left_calf_link" />
+    <child
+      link="left_foot_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.15"
+      upper="0"
+      effort="17"
+      velocity="25" />
+  </joint>
+  <link
+    name="right_hip_yaw_link">
+    <inertial>
+      <origin
+        xyz="-0.057286 0.00077516 -0.048556"
+        rpy="0 0 0" />
+      <mass
+        value="0.53601" />
+      <inertia
+        ixx="0.00041601"
+        ixy="1.0392E-06"
+        ixz="5.1038E-06"
+        iyy="0.00024914"
+        iyz="-1.9076E-06"
+        izz="0.00024172" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_hip_yaw_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_hip_yaw_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hip_yaw_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.058499999999994 -0.0381000000000098"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="right_hip_yaw_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.348"
+      upper="0.348"
+      effort="17"
+      velocity="25" />
+  </joint>
+  <link
+    name="right_hip_roll_link">
+    <inertial>
+      <origin
+        xyz="0.040716 0.024394 -0.00064445"
+        rpy="0 0 0" />
+      <mass
+        value="0.49501" />
+      <inertia
+        ixx="0.00022997"
+        ixy="-1.6046E-05"
+        ixz="-1.5863E-06"
+        iyy="0.00040603"
+        iyz="1.0837E-06"
+        izz="0.0002411" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_hip_roll_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_hip_roll_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hip_roll_joint"
+    type="revolute">
+    <origin
+      xyz="-0.0409999999999765 0 -0.0560000000000338"
+      rpy="0 0 0" />
+    <parent
+      link="right_hip_yaw_link" />
+    <child
+      link="right_hip_roll_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.279"
+      upper="0.436"
+      effort="17"
+      velocity="25" />
+  </joint>
+  <link
+    name="right_thigh_link">
+    <inertial>
+      <origin
+        xyz="3.365E-05 -0.062405 -0.018981"
+        rpy="0 0 0" />
+      <mass
+        value="1.4869" />
+      <inertia
+        ixx="0.0018421"
+        ixy="7.5876E-07"
+        ixz="6.7698E-06"
+        iyy="0.0026083"
+        iyz="5.9336E-06"
+        izz="0.00085259" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_thigh_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_thigh_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hip_pitch_joint"
+    type="revolute">
+    <origin
+      xyz="0.0450000000000022 0.00599999999999724 0"
+      rpy="0 0 0" />
+    <parent
+      link="right_hip_roll_link" />
+    <child
+      link="right_thigh_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.57"
+      upper="0"
+      effort="17"
+      velocity="25" />
+  </joint>
+  <link
+    name="right_calf_link">
+    <inertial>
+      <origin
+        xyz="0.00012762 -0.00031474 -0.067471"
+        rpy="0 0 0" />
+      <mass
+        value="0.35069" />
+      <inertia
+        ixx="0.0005281"
+        ixy="6.7203E-08"
+        ixz="-2.3709E-05"
+        iyy="0.00061938"
+        iyz="6.9593E-07"
+        izz="0.00010231" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_calf_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_calf_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_knee_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.0650000000000031 -0.153000000000011"
+      rpy="0 0 0" />
+    <parent
+      link="right_thigh_link" />
+    <child
+      link="right_calf_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="2.18"
+      effort="23.7"
+      velocity="25" />
+  </joint>
+  <link
+    name="right_foot_link">
+    <inertial>
+      <origin
+        xyz="0.030086 -0.00017647 -0.014076"
+        rpy="0 0 0" />
+      <mass
+        value="0.14538" />
+      <inertia
+        ixx="2.786E-05"
+        ixy="-2.2525E-06"
+        ixz="6.5237E-06"
+        iyy="0.00033149"
+        iyz="1.086E-06"
+        izz="0.00031154" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_foot_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_foot_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_ankle_joint"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.17549999999999"
+      rpy="0 0 0" />
+    <parent
+      link="right_calf_link" />
+    <child
+      link="right_foot_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.15"
+      upper="0"
+      effort="17"
+      velocity="25" />
+  </joint>
+  <link
+    name="neck_pitch_link">
+    <inertial>
+      <origin
+        xyz="1.1633E-09 -8.0344E-05 0.037609"
+        rpy="0 0 0" />
+      <mass
+        value="0.14276" />
+      <inertia
+        ixx="4.09E-05"
+        ixy="-8.3364E-13"
+        ixz="-2.239E-12"
+        iyy="3.8159E-05"
+        iyz="7.3994E-08"
+        izz="2.4185E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/neck_pitch_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/neck_pitch_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="neck_pitch_joint"
+    type="revolute">
+    <origin
+      xyz="0.084125 0 0.018"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="neck_pitch_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.57"
+      upper="0"
+      effort="4"
+      velocity="10" />
+  </joint>
+  <link
+    name="head_pitch_link">
+    <inertial>
+      <origin
+        xyz="-9.7145E-17 -2.3896E-14 0.011563"
+        rpy="0 0 0" />
+      <mass
+        value="0.026521" />
+      <inertia
+        ixx="1.1921E-05"
+        ixy="5.2367E-20"
+        ixz="2.5525E-20"
+        iyy="4.6243E-06"
+        iyz="-5.2943E-19"
+        izz="1.065E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/head_pitch_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/head_pitch_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="head_pitch_joint"
+    type="revolute">
+    <origin
+      xyz="0 0 0.0567499999999963"
+      rpy="0 0 0" />
+    <parent
+      link="neck_pitch_link" />
+    <child
+      link="head_pitch_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.57"
+      effort="4"
+      velocity="10" />
+  </joint>
+  <link
+    name="head_yaw_link">
+    <inertial>
+      <origin
+        xyz="-0.0010482 2.0744E-07 0.023825"
+        rpy="0 0 0" />
+      <mass
+        value="0.61756" />
+      <inertia
+        ixx="0.0019848"
+        ixy="-7.3331E-09"
+        ixz="-3.9783E-06"
+        iyy="0.0014779"
+        iyz="-9.1719E-10"
+        izz="0.0032024" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/head_yaw_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/head_yaw_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="head_yaw_joint"
+    type="revolute">
+    <origin
+      xyz="0 0 0.0226499999999959"
+      rpy="0 0 0" />
+    <parent
+      link="head_pitch_link" />
+    <child
+      link="head_yaw_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="4"
+      velocity="10" />
+  </joint>
+  <link
+    name="left_eye_link">
+    <inertial>
+      <origin
+        xyz="-0.003 3.1031E-14 3.6637E-14"
+        rpy="0 0 0" />
+      <mass
+        value="0.012486" />
+      <inertia
+        ixx="3.596E-06"
+        ixy="1.3551E-19"
+        ixz="-1.7758E-19"
+        iyy="1.8354E-06"
+        iyz="1.2176E-23"
+        izz="1.8354E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_eye_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/left_eye_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_eye_joint"
+    type="fixed">
+    <origin
+      xyz="0.0900000000000077 0.0399967299147792 0.0500000013366886"
+      rpy="0 0 0" />
+    <parent
+      link="head_yaw_link" />
+    <child
+      link="left_eye_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="right_eye_link">
+    <inertial>
+      <origin
+        xyz="-0.003 -2.8449E-16 -8.3267E-17"
+        rpy="0 0 0" />
+      <mass
+        value="0.012486" />
+      <inertia
+        ixx="3.596E-06"
+        ixy="1.6933E-19"
+        ixz="4.9233E-20"
+        iyy="1.8354E-06"
+        iyz="-6.6112E-23"
+        izz="1.8354E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_eye_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.6 0.6 0.6 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://duck/meshes/right_eye_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_eye_joint"
+    type="fixed">
+    <origin
+      xyz="0.0900000000000238 -0.0400000000000416 0.0500000000000357"
+      rpy="0 0 0" />
+    <parent
+      link="head_yaw_link" />
+    <child
+      link="right_eye_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>
